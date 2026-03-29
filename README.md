@@ -32,7 +32,7 @@ Default setup: 256 particles on a 16×16 square lattice in a 30×30 box, dt = 0.
 Requires Python 3.10+ and pip.
 
 ```bash
-git clone https://github.com/<your-username>/atomos.git
+git clone https://github.com/Roshan-Rengadurai/atomos.git
 cd atomos
 python -m venv .venv
 source .venv/bin/activate       # Windows: .venv\Scripts\activate
